@@ -88,7 +88,7 @@ List of machine learning inference engines and APIs that are optimized for execu
 
 ### Caffe 2
 
-* Source code: <https://github.com/pytorch/pytorch/tree/master/caffe2> ⭐ 105,760 | 🐛 18,694 | 🌐 Python | 📅 2026-11-27
+* Source code: <https://github.com/pytorch/pytorch/tree/master/caffe2> ⭐ 105,698 | 🐛 18,702 | 🌐 Python | 📅 2026-11-28
 * Documentation: <https://caffe2.ai/>
 * Facebook
 
@@ -99,7 +99,7 @@ List of machine learning inference engines and APIs that are optimized for execu
 
 ### CosmoEdge
 
-* Source code: <https://github.com/cosmo-wander-ai/cosmo-edge> ⭐ 2,127 | 🐛 14 | 🌐 C | 📅 2026-11-27
+* Source code: <https://github.com/cosmo-wander-ai/cosmo-edge> ⭐ 2,130 | 🐛 14 | 🌐 C | 📅 2026-11-27
 * Documentation: <https://www.cosmowander.ai/docs/>
 * CosmoEdge Contributors
 
@@ -127,7 +127,7 @@ List of machine learning inference engines and APIs that are optimized for execu
 
 ### MNN
 
-* Source code: <https://github.com/alibaba/MNN> ⭐ 16,634 | 🐛 112 | 🌐 C++ | 📅 2026-11-27
+* Source code: <https://github.com/alibaba/MNN> ⭐ 16,644 | 🐛 122 | 🌐 C++ | 📅 2026-11-27
 * Alibaba
 
 ### MXNet
@@ -137,7 +137,7 @@ List of machine learning inference engines and APIs that are optimized for execu
 
 ### NCNN
 
-* Source code: <https://github.com/tencent/ncnn> ⭐ 24,107 | 🐛 1,331 | 🌐 C++ | 📅 2026-11-26
+* Source code: <https://github.com/tencent/ncnn> ⭐ 24,110 | 🐛 1,332 | 🌐 C++ | 📅 2026-11-26
 * Tencent
 
 ### Neural Networks API
@@ -162,7 +162,7 @@ List of machine learning inference engines and APIs that are optimized for execu
 
 ### TensorFlow Lite
 
-* Source code: <https://github.com/tensorflow/tensorflow/tree/master/tensorflow/lite> ⭐ 201,819 | 🐛 3,391 | 🌐 C++ | 📅 2026-11-27
+* Source code: <https://github.com/tensorflow/tensorflow/tree/master/tensorflow/lite> ⭐ 201,730 | 🐛 3,407 | 🌐 C++ | 📅 2026-11-28
 * Documentation: <https://www.tensorflow.org/lite/>
 * Google
 
@@ -259,7 +259,7 @@ Competition with focus on the best vision solutions that can simultaneously achi
 
 ## Other Resources
 
-### [Awesome EMDL](https://github.com/EMDL/awesome-emdl) ⭐ 768 | 🐛 3 | 📅 2023-03-14
+### [Awesome EMDL](https://github.com/EMDL/awesome-emdl) ⭐ 767 | 🐛 3 | 📅 2023-03-14
 
 Embedded and mobile deep learning research resources
 
@@ -291,4 +291,4 @@ To the extent possible under law, [Bisonai](https://bisonai.com/) has waived all
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._

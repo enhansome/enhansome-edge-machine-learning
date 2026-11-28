@@ -167,11 +167,11 @@
                 "id": 65600975,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T19:15:32Z",
-                "open_issues": 18694,
+                "last_commit": "2026-11-28T18:14:24Z",
+                "open_issues": 18702,
                 "owner": "pytorch",
                 "repo": "pytorch",
-                "stars": 105760,
+                "stars": 105698,
                 "topics": [
                   "autograd",
                   "deep-learning",
@@ -208,7 +208,7 @@
                 "open_issues": 14,
                 "owner": "cosmo-wander-ai",
                 "repo": "cosmo-edge",
-                "stars": 2127,
+                "stars": 2130,
                 "topics": [
                   "bm1688",
                   "computer-vision",
@@ -347,10 +347,10 @@
                 "language": "C++",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T08:20:46Z",
-                "open_issues": 112,
+                "open_issues": 122,
                 "owner": "alibaba",
                 "repo": "MNN",
-                "stars": 16634,
+                "stars": 16644,
                 "topics": [
                   "arm",
                   "convolution",
@@ -387,10 +387,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-26T15:11:17Z",
-                "open_issues": 1331,
+                "open_issues": 1332,
                 "owner": "Tencent",
                 "repo": "ncnn",
-                "stars": 24107,
+                "stars": 24110,
                 "topics": [
                   "android",
                   "arm-neon",
@@ -520,11 +520,11 @@
                 "id": 45717250,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T19:28:42Z",
-                "open_issues": 3391,
+                "last_commit": "2026-11-28T16:08:49Z",
+                "open_issues": 3407,
                 "owner": "tensorflow",
                 "repo": "tensorflow",
-                "stars": 201819,
+                "stars": 201730,
                 "topics": [
                   "deep-learning",
                   "deep-neural-networks",
@@ -625,7 +625,7 @@
             "open_issues": 3,
             "owner": "csarron",
             "repo": "awesome-emdl",
-            "stars": 768,
+            "stars": 767,
             "topics": [
               "deep-learning",
               "deep-neural-networks",
@@ -702,7 +702,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:30:20.185Z",
+    "last_updated": "2026-11-28T18:16:41.728Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome edge machine learning resources, including research papers, inference engines, challenges, books, meetups and others.",
@@ -714,7 +714,7 @@
       "open_issues": 1,
       "owner": "Bisonai",
       "repo": "awesome-edge-machine-learning",
-      "stars": 281,
+      "stars": 280,
       "topics": [
         "auto-ml",
         "awesome-list",

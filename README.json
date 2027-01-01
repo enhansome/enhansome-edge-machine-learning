@@ -17,11 +17,11 @@
                 "id": 84570214,
                 "language": "C++",
                 "license": null,
-                "last_commit": "2026-11-30T21:00:16Z",
+                "last_commit": "2026-12-21T09:04:58Z",
                 "open_issues": 10,
                 "owner": "ARM-software",
                 "repo": "ComputeLibrary",
-                "stars": 3214,
+                "stars": 3218,
                 "topics": [
                   "aarch64",
                   "android",
@@ -167,11 +167,11 @@
                 "id": 65600975,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T08:02:28Z",
-                "open_issues": 18824,
+                "last_commit": "2027-01-01T18:16:48Z",
+                "open_issues": 20040,
                 "owner": "pytorch",
                 "repo": "pytorch",
-                "stars": 105882,
+                "stars": 106631,
                 "topics": [
                   "autograd",
                   "deep-learning",
@@ -204,11 +204,11 @@
                 "id": 1263549136,
                 "language": "C",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T06:35:34Z",
-                "open_issues": 15,
+                "last_commit": "2026-12-31T19:13:25Z",
+                "open_issues": 17,
                 "owner": "cosmo-wander-ai",
                 "repo": "cosmo-edge",
-                "stars": 2135,
+                "stars": 2761,
                 "topics": [
                   "bm1688",
                   "computer-vision",
@@ -238,6 +238,55 @@
           "children": [
             {
               "node_type": "item",
+              "title": "Source code: https://github.com/Desert-Ant-Labs/desert-ant-core",
+              "description": "Desert-Ant-Labs/desert-ant-core",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "On-device AI SDKs for Apple, Android, Linux, Windows, and the web. Specialized models and local LLMs that run offline in Swift, Kotlin, and JavaScript on Ant Kernels, Core ML, WebGPU, and WebAssembly.",
+                "homepage": "https://desertant.com",
+                "id": 1295267301,
+                "language": "Swift",
+                "license": "NOASSERTION",
+                "last_commit": "2026-12-23T15:01:46Z",
+                "open_issues": 19,
+                "owner": "Desert-Ant-Labs",
+                "repo": "desert-ant-core",
+                "stars": 494,
+                "topics": [
+                  "android",
+                  "browser",
+                  "coreml",
+                  "edge-ai",
+                  "inference",
+                  "ios",
+                  "javascript",
+                  "kotlin",
+                  "linux",
+                  "macos",
+                  "nodejs",
+                  "offline",
+                  "on-device",
+                  "privacy",
+                  "sdk",
+                  "swift",
+                  "typescript",
+                  "webassembly",
+                  "webgpu",
+                  "windows"
+                ]
+              },
+              "first_seen": "2027-01-01T18:18:45.571Z"
+            }
+          ],
+          "description": null,
+          "node_type": "group",
+          "title": "Desert Ant Labs"
+        },
+        {
+          "children": [
+            {
+              "node_type": "item",
               "title": "Source code: https://github.com/Microsoft/ELL",
               "description": "microsoft/ELL",
               "children": [],
@@ -252,7 +301,7 @@
                 "open_issues": 33,
                 "owner": "microsoft",
                 "repo": "ELL",
-                "stars": 2301,
+                "stars": 2296,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:11:21.939Z"
@@ -312,10 +361,10 @@
                 "language": "C++",
                 "license": "Apache-2.0",
                 "last_commit": "2024-06-17T09:17:33Z",
-                "open_issues": 62,
+                "open_issues": 63,
                 "owner": "XiaoMi",
                 "repo": "mace",
-                "stars": 5051,
+                "stars": 5054,
                 "topics": [
                   "deep-learning",
                   "hvx",
@@ -346,11 +395,11 @@
                 "id": 181436799,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T08:01:26Z",
-                "open_issues": 128,
+                "last_commit": "2026-12-31T02:15:25Z",
+                "open_issues": 289,
                 "owner": "alibaba",
                 "repo": "MNN",
-                "stars": 16680,
+                "stars": 16903,
                 "topics": [
                   "arm",
                   "convolution",
@@ -386,11 +435,11 @@
                 "id": 95879426,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-26T15:11:17Z",
-                "open_issues": 1337,
+                "last_commit": "2027-01-01T12:07:29Z",
+                "open_issues": 1454,
                 "owner": "Tencent",
                 "repo": "ncnn",
-                "stars": 24140,
+                "stars": 24349,
                 "topics": [
                   "android",
                   "arm-neon",
@@ -439,7 +488,7 @@
                 "open_issues": 49,
                 "owner": "PaddlePaddle",
                 "repo": "Paddle-Lite",
-                "stars": 7291,
+                "stars": 7295,
                 "topics": [
                   "arm",
                   "baidu",
@@ -478,7 +527,7 @@
                 "open_issues": 253,
                 "owner": "OAID",
                 "repo": "Tengine",
-                "stars": 4536,
+                "stars": 4538,
                 "topics": [
                   "acl",
                   "arm",
@@ -520,11 +569,11 @@
                 "id": 45717250,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T07:42:22Z",
-                "open_issues": 3462,
+                "last_commit": "2027-01-01T09:58:17Z",
+                "open_issues": 3727,
                 "owner": "tensorflow",
                 "repo": "tensorflow",
-                "stars": 201954,
+                "stars": 200538,
                 "topics": [
                   "deep-learning",
                   "deep-neural-networks",
@@ -561,7 +610,7 @@
                 "open_issues": 17,
                 "owner": "JDAI-CV",
                 "repo": "dabnn",
-                "stars": 776,
+                "stars": 775,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:11:21.939Z"
@@ -588,11 +637,11 @@
             "id": 99764044,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-12-01T01:35:51Z",
+            "last_commit": "2026-12-28T11:46:33Z",
             "open_issues": 29,
             "owner": "basicmi",
             "repo": "AI-Chip",
-            "stars": 1710,
+            "stars": 1716,
             "topics": [
               "ai-chips",
               "chip",
@@ -645,6 +694,48 @@
         },
         {
           "children": [],
+          "description": "Curated robotics resources including edge perception and deployment examples",
+          "node_type": "item",
+          "repo_info": {
+            "archived": false,
+            "description": "2,000 curated embodied AI and robotics resources with bilingual metadata and transparent ranking",
+            "homepage": "https://botstest.com/",
+            "id": 1412004810,
+            "language": "Python",
+            "license": "CC0-1.0",
+            "last_commit": "2026-12-11T13:17:14Z",
+            "open_issues": 1,
+            "owner": "fendouai",
+            "repo": "awesome-embodied-ai",
+            "stars": 177,
+            "topics": [
+              "awesome",
+              "awesome-list",
+              "benchmarks",
+              "datasets",
+              "embodied-ai",
+              "embodied-intelligence",
+              "foundation-models",
+              "humanoid-robots",
+              "imitation-learning",
+              "open-source",
+              "physical-ai",
+              "reinforcement-learning",
+              "robot-learning",
+              "robot-simulation",
+              "robotic-manipulation",
+              "robotics",
+              "ros2",
+              "vision-language-action",
+              "vla",
+              "world-models"
+            ]
+          },
+          "title": "Awesome Embodied AI",
+          "first_seen": "2027-01-01T18:18:45.571Z"
+        },
+        {
+          "children": [],
           "description": "A curated list of neural network pruning resources",
           "node_type": "item",
           "repo_info": {
@@ -658,7 +749,7 @@
             "open_issues": 16,
             "owner": "he-y",
             "repo": "Awesome-Pruning",
-            "stars": 2496,
+            "stars": 2494,
             "topics": [
               "awesome-list",
               "model-acceleration",
@@ -681,10 +772,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2025-04-04T12:12:45Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "MingSun-Tse",
             "repo": "Efficient-Deep-Learning",
-            "stars": 959,
+            "stars": 958,
             "topics": [
               "deep-learning",
               "deep-neural-networks",
@@ -696,13 +787,47 @@
           },
           "title": "Efficient DNNs",
           "first_seen": "2026-08-28T21:11:21.939Z"
+        },
+        {
+          "children": [],
+          "description": "Compares stock SGLang and accepted-prefix replay on Jetson Thor, with matched draft width, throughput, greedy output agreement and verifier counts.",
+          "node_type": "item",
+          "repo_info": {
+            "archived": false,
+            "description": "Official AX Engine CUDA platform. Speculative decoding on SGLang for NVIDIA GPUs on Linux amd64 and arm64.",
+            "homepage": null,
+            "id": 1465274898,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2027-01-01T14:33:58Z",
+            "open_issues": 0,
+            "owner": "defai-digital",
+            "repo": "ax-engine-sglang",
+            "stars": 1,
+            "topics": [
+              "cuda",
+              "gpu",
+              "inference",
+              "linux",
+              "llm",
+              "model-serving",
+              "nvidia",
+              "openai-api",
+              "python",
+              "qwen",
+              "sglang",
+              "speculative-decoding"
+            ]
+          },
+          "title": "Jetson Thor DFlash2 replay benchmark",
+          "first_seen": "2027-01-01T18:18:45.571Z"
         }
       ],
       "title": "Other Resources"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T08:02:53.481Z",
+    "last_updated": "2027-01-01T18:18:45.571Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome edge machine learning resources, including research papers, inference engines, challenges, books, meetups and others.",
@@ -710,7 +835,7 @@
       "id": 194094333,
       "language": "Python",
       "license": "NOASSERTION",
-      "last_commit": "2026-10-17T09:20:35Z",
+      "last_commit": "2026-12-24T07:32:41Z",
       "open_issues": 2,
       "owner": "Bisonai",
       "repo": "awesome-edge-machine-learning",
@@ -730,7 +855,7 @@
         "quantization"
       ]
     },
-    "original_repository_sha": "a9a466a14f6ea4803fcecfde6c5bdd3a5d2cf959",
+    "original_repository_sha": "65396a18920edbb5e3dea84b578b919e16d6eb0c",
     "enhanced_repository": "enhansome/enhansome-edge-machine-learning",
     "enhanced_repository_description": null,
     "title": "Awesome Edge Machine Learning with stars"

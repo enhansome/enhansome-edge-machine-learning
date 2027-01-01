@@ -71,7 +71,7 @@ List of machine learning inference engines and APIs that are optimized for execu
 
 ### Arm Compute Library
 
-* Source code: <https://github.com/ARM-software/ComputeLibrary> ⭐ 3,214 | 🐛 10 | 🌐 C++ | 📅 2026-11-30
+* Source code: <https://github.com/ARM-software/ComputeLibrary> ⭐ 3,218 | 🐛 10 | 🌐 C++ | 📅 2026-12-21
 * Arm
 
 ### BakeNN
@@ -88,7 +88,7 @@ List of machine learning inference engines and APIs that are optimized for execu
 
 ### Caffe 2
 
-* Source code: <https://github.com/pytorch/pytorch/tree/master/caffe2> ⭐ 105,882 | 🐛 18,824 | 🌐 Python | 📅 2026-12-02
+* Source code: <https://github.com/pytorch/pytorch/tree/master/caffe2> ⭐ 106,631 | 🐛 20,040 | 🌐 Python | 📅 2027-01-01
 * Documentation: <https://caffe2.ai/>
 * Facebook
 
@@ -99,7 +99,7 @@ List of machine learning inference engines and APIs that are optimized for execu
 
 ### CosmoEdge
 
-* Source code: <https://github.com/cosmo-wander-ai/cosmo-edge> ⭐ 2,135 | 🐛 15 | 🌐 C | 📅 2026-12-02
+* Source code: <https://github.com/cosmo-wander-ai/cosmo-edge> ⭐ 2,761 | 🐛 17 | 🌐 C | 📅 2026-12-31
 * Documentation: <https://www.cosmowander.ai/docs/>
 * CosmoEdge Contributors
 
@@ -107,6 +107,12 @@ List of machine learning inference engines and APIs that are optimized for execu
 
 * Documentation: <https://deeplearning4j.org/docs/latest/deeplearning4j-android>
 * Skymind
+
+### Desert Ant Labs
+
+* Source code: <https://github.com/Desert-Ant-Labs/desert-ant-core> ⭐ 494 | 🐛 19 | 🌐 Swift | 📅 2026-12-23
+* Documentation: <https://desertant.com/docs/>
+* Desert Ant Labs
 
 ### Embedded Learning Library
 
@@ -121,13 +127,13 @@ List of machine learning inference engines and APIs that are optimized for execu
 
 ### MACE
 
-* Source code: <https://github.com/XiaoMi/mace> ⭐ 5,051 | 🐛 62 | 🌐 C++ | 📅 2024-06-17
+* Source code: <https://github.com/XiaoMi/mace> ⭐ 5,054 | 🐛 63 | 🌐 C++ | 📅 2024-06-17
 * Documentation: <https://mace.readthedocs.io/>
 * XiaoMi
 
 ### MNN
 
-* Source code: <https://github.com/alibaba/MNN> ⭐ 16,680 | 🐛 128 | 🌐 C++ | 📅 2026-12-02
+* Source code: <https://github.com/alibaba/MNN> ⭐ 16,903 | 🐛 289 | 🌐 C++ | 📅 2026-12-31
 * Alibaba
 
 ### MXNet
@@ -137,7 +143,7 @@ List of machine learning inference engines and APIs that are optimized for execu
 
 ### NCNN
 
-* Source code: <https://github.com/tencent/ncnn> ⭐ 24,140 | 🐛 1,337 | 🌐 C++ | 📅 2026-11-26
+* Source code: <https://github.com/tencent/ncnn> ⭐ 24,349 | 🐛 1,454 | 🌐 C++ | 📅 2027-01-01
 * Tencent
 
 ### Neural Networks API
@@ -147,7 +153,7 @@ List of machine learning inference engines and APIs that are optimized for execu
 
 ### Paddle Mobile
 
-* Source code: <https://github.com/PaddlePaddle/paddle-mobile> ⭐ 7,291 | 🐛 49 | 🌐 C++ | 📅 2026-04-27
+* Source code: <https://github.com/PaddlePaddle/paddle-mobile> ⭐ 7,295 | 🐛 49 | 🌐 C++ | 📅 2026-04-27
 * Baidu
 
 ### Qualcomm Neural Processing SDK for AI
@@ -157,18 +163,18 @@ List of machine learning inference engines and APIs that are optimized for execu
 
 ### Tengine
 
-* Source code: <https://github.com/OAID/Tengine> ⭐ 4,536 | 🐛 253 | 🌐 C++ | 📅 2025-03-06
+* Source code: <https://github.com/OAID/Tengine> ⭐ 4,538 | 🐛 253 | 🌐 C++ | 📅 2025-03-06
 * OAID
 
 ### TensorFlow Lite
 
-* Source code: <https://github.com/tensorflow/tensorflow/tree/master/tensorflow/lite> ⭐ 201,954 | 🐛 3,462 | 🌐 C++ | 📅 2026-12-02
+* Source code: <https://github.com/tensorflow/tensorflow/tree/master/tensorflow/lite> ⭐ 200,538 | 🐛 3,727 | 🌐 C++ | 📅 2027-01-01
 * Documentation: <https://www.tensorflow.org/lite/>
 * Google
 
 ### dabnn
 
-* Source code: <https://github.com/JDAI-CV/dabnn> ⭐ 776 | 🐛 17 | 🌐 C++ | 📅 2019-11-12
+* Source code: <https://github.com/JDAI-CV/dabnn> ⭐ 775 | 🐛 17 | 🌐 C++ | 📅 2019-11-12
 * JDAI Computer Vision
 
 ## MCU and MPU Software Packages
@@ -219,7 +225,7 @@ The NXP® eIQ™ machine learning software development environment enables the u
 
 List of resources about AI Chips
 
-### [AI Chip (ICs and IPs)](https://github.com/basicmi/AI-Chip) ⭐ 1,710 | 🐛 29 | 🌐 Python | 📅 2026-12-01
+### [AI Chip (ICs and IPs)](https://github.com/basicmi/AI-Chip) ⭐ 1,716 | 🐛 29 | 🌐 Python | 📅 2026-12-28
 
 A list of ICs and IPs for AI, Machine Learning and Deep Learning
 
@@ -263,19 +269,31 @@ Competition with focus on the best vision solutions that can simultaneously achi
 
 Embedded and mobile deep learning research resources
 
-### [Awesome Pruning](https://github.com/he-y/Awesome-Pruning) ⭐ 2,496 | 🐛 16 | 📅 2024-04-04
+### [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) ⭐ 177 | 🐛 1 | 🌐 Python | 📅 2026-12-11
+
+Curated robotics resources including edge perception and deployment examples
+
+### [Awesome Pruning](https://github.com/he-y/Awesome-Pruning) ⭐ 2,494 | 🐛 16 | 📅 2024-04-04
 
 A curated list of neural network pruning resources
 
-### [Efficient DNNs](https://github.com/MingSun-Tse/EfficientDNNs) ⭐ 959 | 🐛 1 | 📅 2025-04-04
+### [Efficient DNNs](https://github.com/MingSun-Tse/EfficientDNNs) ⭐ 958 | 🐛 2 | 📅 2025-04-04
 
 Collection of recent methods on DNN compression and acceleration
+
+### [Jetson Thor DFlash2 replay benchmark](https://github.com/defai-digital/ax-engine-sglang/blob/16bc3411c3932c6b273f9ec220913659056cd0cd/results/sglang_v1_stock_vs_ax_thor_2026-12-10/REPORT.md) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2027-01-01
+
+Compares stock SGLang and accepted-prefix replay on Jetson Thor, with matched draft width, throughput, greedy output agreement and verifier counts.
 
 ### [Machine Think](https://machinethink.net/)
 
 Machine learning tutorials targeted for iOS devices
 
 ### [Pete Warden's blog](https://petewarden.com/)
+
+### [XChips](https://xchips.org/)
+
+Open, physics-calibrated (2.00% MAPE Roofline) edge AI chip LLM benchmark across 82 SoCs/NPUs and 15 models (Qwen3.5, Gemma 4 E2B, 35B MoE)
 
 ## Contribute
 
@@ -291,4 +309,4 @@ To the extent possible under law, [Bisonai](https://bisonai.com/) has waived all
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
